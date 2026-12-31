@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>致 某某</title>
+<title>致 佳怡</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body {
@@ -471,13 +471,13 @@
 <div class="page">
 
   <div class="hero">
-    <h1>致 某某</h1>
-    <p>有些话，想认真地对你说。<br>往下看，是我为你准备的小小世界。</p >
+    <h1>致 佳怡</h1>
+    <p>有些话，想要借今天这个机会认真告诉你。</p >
     <button class="btn" type="button" id="goBtn">点我 ↓</button>
   </div>
 
   <div class="section" id="drawSection">
-    <h2>我 想 和 你 做 的 事</h2>
+    <h2>无数次幻想与你同行的画面</h2>
     <div class="draw-box">
       <div class="draw-result" id="drawResult">点击下方按钮，抽一件小事</div>
       <button class="draw-btn" type="button" id="drawBtn">抽 一 签</button>
@@ -487,7 +487,7 @@
   <div class="section">
     <h2>一 封 信</h2>
     <div class="letter">
-      某某：<br><br>
+      佳怡：<br><br>
       这是一段替换成你自己话的信。<br>
       不用写得太华丽，真诚最重要。写你们之间的细节，写你什么时候开始在意她，写你想和她一起做什么。<br><br>
        <div class="sign">—— 你的名字</div>
@@ -502,8 +502,8 @@
 
 <div class="popup" id="popup">
   <div class="box">
-    <h3>我 喜 欢 你</h3>
-    <p>不是一时兴起，是认真想了很久。<br>你愿意的话，我想一直陪在你身边。</p >
+    <h3>如果你看完这些</h3>
+    <p>请给薛明浩扣个一</p >
     <button type="button" id="closeBtn">关闭</button>
   </div>
 </div>
@@ -516,17 +516,16 @@
 
   // 抽签
   const wishes = [
-    "一起去看一次海，听浪声到天黑",
-    "下雨天窝在沙发上看一部老电影",
-    "去逛一次夜市，从街头吃到街尾",
-    "一起坐一次摩天轮，在最高点偷偷许愿",
-    "周末早起做一顿早餐，你负责吃，我负责做",
-    "一起去一次游乐园，把没长大的那部分补回来",
-    "冬天一起喝热奶茶，把手揣进同一个口袋",
-    "去图书馆待一个下午，不说话也很安心",
-    "一起拍一组很傻的照片，老了还能笑",
-    "去山顶看一次日出，你靠着我睡着也没关系"
-  ];
+    "与你一起做饭，品尝，欢笑",
+    "一起度过此后每一个节日",
+    "无论生老病死，都可以倚靠对方的肩膀",
+    "一起漫步于海边",
+    "珍视着此后互相陪伴的每一秒",
+    "认真规划，布置我们的小家",
+    "买各种幼稚的情侣用品",
+    "挑选一对属于我们的情侣对戒",
+    "一直在一起"
+      ];
   let lastIndex = -1;
   function drawWish() {
     let idx = Math.floor(Math.random() * wishes.length);
